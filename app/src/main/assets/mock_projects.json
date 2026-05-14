@@ -1,0 +1,51 @@
+{
+  "projects": [
+    {
+      "id": "p1",
+      "name": { "en": "Main Road Repair", "kn": "ಮುಖ್ಯ ರಸ್ತೆಯ ದುರಸ್ತಿ" },
+      "category": "Roads",
+      "budget": 2500000,
+      "allocated": 1750000,
+      "contractor": "Shri. K. Rayappa",
+      "expectedCompletionDate": "2026-12-15",
+      "progressPercent": 50,
+      "statusText": "In progress",
+      "statusTag": "Live",
+      "isCompleted": false,
+      "lastUpdatedEpochMs": 1772457000000,
+      "images": {
+        "thumbnail": "thumb_p1.jpg",
+        "before": "before_p1.jpg",
+        "after": "after_p1.jpg"
+      },
+      "updates": [
+        { "timestamp": "2026-04-01", "message": "Work started at Phase 1" },
+        { "timestamp": "2026-05-01", "message": "50% of concrete laid" }
+      ]
+    },
+    {
+      "id": "p2",
+      "name": { "en": "Borewell Installation", "kn": "ಬೋರ್‌ವೆಲ್ ಸ್ಥಾಪನೆ" },
+      "category": "Water",
+      "budget": 800000,
+      "allocated": 250000,
+      "contractor": "Sri. Nagaraj",
+      "expectedCompletionDate": "2026-10-01",
+      "progressPercent": 30,
+      "statusText": "Foundation work going on",
+      "statusTag": "In Progress",
+      "isCompleted": false,
+      "lastUpdatedEpochMs": 1773321000000,
+      "images": {
+        "thumbnail": "thumb_p2.jpg",
+        "before": "before_p2.jpg",
+        "after": "after_p2.jpg"
+      },
+      "updates": [
+        { "timestamp": "2026-03-18", "message": "Site survey completed" },
+        { "timestamp": "2026-04-10", "message": "Drilling started" }
+      ]
+    }
+  ]
+}
+
